@@ -1,0 +1,21 @@
+{
+  "0-legal-notice": "Remotive API Legal Notice: credit Remotive as the source and link back to the job URL.",
+  "job-count": 2,
+  "jobs": [
+    {
+      "id": 1987654,
+      "url": "https://remotive.com/remote-jobs/software-dev/engenheiro-de-software-1987654",
+      "title": "Engenheiro de Software (Node.js)",
+      "company_name": "Guaraná Cloud",
+      "company_logo": "https://remotive.com/job/1987654/logo",
+      "category": "Software Development",
+      "tags": ["node.js", "typescript"],
+      "job_type": "full_time",
+      "publication_date": "2026-11-23T15:04:11",
+      "candidate_required_location": "Brazil, Portugal",
+      "salary": "R$ 15.000 - R$ 20.000 / mês",
+      "description": "<p>Você vai trabalhar com Node.js e TypeScript na nossa equipe. A empresa tem experiência em produtos para você crescer.</p>"
+    },
+    "not-a-job-object"
+  ]
+}

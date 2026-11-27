@@ -1,0 +1,60 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "3b5c7d9e-aaaa-4bbb-8ccc-0123456789ab",
+      "title": "Senior Machine Learning Engineer",
+      "department": "Engineering",
+      "team": "ML Platform",
+      "employmentType": "FullTime",
+      "location": "Remote - Brazil",
+      "secondaryLocations": [
+        {"location": "Florianópolis", "address": {"postalAddress": {"addressLocality": "Florianópolis", "addressCountry": "Brazil"}}}
+      ],
+      "publishedAt": "2026-11-10T14:30:00.000+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": {"postalAddress": {"addressRegion": "Santa Catarina", "addressCountry": "Brazil", "addressLocality": "Florianópolis"}},
+      "jobUrl": "https://jobs.ashbyhq.com/acai-analytics/3b5c7d9e-aaaa-4bbb-8ccc-0123456789ab",
+      "applyUrl": "https://jobs.ashbyhq.com/acai-analytics/3b5c7d9e-aaaa-4bbb-8ccc-0123456789ab/application",
+      "descriptionHtml": "<p>Join our team to build ML systems with Python and PyTorch. You will work with the data team and we value your experience.</p>",
+      "descriptionPlain": "Join our team to build ML systems with Python and PyTorch. You will work with the data team and we value your experience.",
+      "compensation": {
+        "compensationTierSummary": "$90K – $120K • Offers Equity",
+        "scrapeableCompensationSalarySummary": "$90K - $120K",
+        "compensationTiers": [],
+        "summaryComponents": [
+          {"compensationType": "EquityPercentage", "interval": "NONE", "minValue": 0.01, "maxValue": 0.05},
+          {"compensationType": "Salary", "interval": "1 YEAR", "currencyCode": "USD", "minValue": 90000, "maxValue": 120000}
+        ]
+      }
+    },
+    {
+      "title": "Analista de Operações",
+      "department": "Operações",
+      "employmentType": "Intern",
+      "location": "São Paulo",
+      "secondaryLocations": [],
+      "publishedAt": "2026-11-12T09:00:00.000-03:00",
+      "isListed": true,
+      "isRemote": false,
+      "workplaceType": "OnSite",
+      "jobUrl": "https://jobs.ashbyhq.com/acai-analytics/ops-intern",
+      "applyUrl": "https://jobs.ashbyhq.com/acai-analytics/ops-intern/application",
+      "descriptionPlain": "Estágio presencial em São Paulo."
+    },
+    {
+      "id": "hidden-job",
+      "title": "Unlisted role",
+      "isListed": false,
+      "jobUrl": "https://jobs.ashbyhq.com/acai-analytics/hidden-job"
+    },
+    {
+      "id": "weird-title",
+      "title": {"pt": "Título em objeto"},
+      "isListed": true,
+      "jobUrl": "https://jobs.ashbyhq.com/acai-analytics/weird-title"
+    }
+  ]
+}

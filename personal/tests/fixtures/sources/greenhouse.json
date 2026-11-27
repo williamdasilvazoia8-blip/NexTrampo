@@ -1,0 +1,33 @@
+{
+  "jobs": [
+    {
+      "id": 4012345,
+      "internal_job_id": 900001,
+      "title": "Engenheira de Dados Sênior",
+      "updated_at": "2026-11-20T10:15:00-03:00",
+      "first_published": "2026-11-02T09:00:00-03:00",
+      "requisition_id": "REQ-77",
+      "location": {"name": "São Paulo, Brasil (Híbrido)"},
+      "absolute_url": "https://boards.greenhouse.io/cafeconfeito/jobs/4012345",
+      "company_name": "Café com Feito Tecnologia",
+      "metadata": null,
+      "content": "&lt;h2&gt;Sobre a vaga&lt;/h2&gt;&lt;p&gt;Você vai trabalhar com a nossa equipe de dados para construir pipelines em Python e SQL. A empresa oferece experiência com &amp;quot;dados em escala&amp;quot; e uma equipe para você crescer.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Experiência com Airflow&lt;/li&gt;&lt;li&gt;Conhecimento de dbt&lt;/li&gt;&lt;/ul&gt;"
+    },
+    {
+      "id": 4012399,
+      "title": "Backend Engineer",
+      "updated_at": "2026-11-21T12:00:00Z",
+      "location": {"name": "Remote - Brazil"},
+      "absolute_url": "https://boards.greenhouse.io/cafeconfeito/jobs/4012399",
+      "content": "&lt;p&gt;We are looking for an engineer to join our team. You will work with Go and the skills you bring to our platform team are key for the experience.&lt;/p&gt;"
+    },
+    {
+      "id": 4012400,
+      "title": "Vaga sem URL",
+      "updated_at": "2026-11-21T12:00:00Z",
+      "location": {"name": "Curitiba"},
+      "content": "&lt;p&gt;Sem link.&lt;/p&gt;"
+    }
+  ],
+  "meta": {"total": 3}
+}

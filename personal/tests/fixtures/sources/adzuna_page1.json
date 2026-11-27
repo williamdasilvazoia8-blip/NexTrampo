@@ -1,0 +1,40 @@
+{
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+  "count": 2,
+  "mean": 7500.0,
+  "results": [
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "4932010001",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.fake",
+      "title": "Desenvolvedor <strong>Python</strong> Júnior",
+      "description": "Buscamos pessoa desenvolvedora <strong>Python</strong> para atuar em regime híbrido com a nossa equipe de dados...",
+      "company": {"__CLASS__": "Adzuna::API::Response::Company", "display_name": "Tapioca Sistemas Ltda."},
+      "location": {"__CLASS__": "Adzuna::API::Response::Location", "display_name": "Campinas, São Paulo", "area": ["Brasil", "São Paulo", "Campinas"]},
+      "category": {"__CLASS__": "Adzuna::API::Response::Category", "label": "Empregos em TI", "tag": "it-jobs"},
+      "redirect_url": "https://www.adzuna.com.br/land/ad/4932010001?se=abc&v=def",
+      "created": "2026-11-25T08:12:44Z",
+      "salary_min": 4500,
+      "salary_max": 6000,
+      "salary_is_predicted": "0",
+      "contract_type": "permanent",
+      "contract_time": "full_time",
+      "latitude": -22.9,
+      "longitude": -47.06
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "4932010002",
+      "title": "Analista de Dados",
+      "description": "Vaga remota para analista de dados com SQL e Power BI.",
+      "company": {"display_name": "Jabuticaba Dados S.A."},
+      "location": {"display_name": "Brasil", "area": ["Brasil"]},
+      "redirect_url": "https://www.adzuna.com.br/land/ad/4932010002?se=abc&v=ghi",
+      "created": "2026-11-24T18:00:00Z",
+      "salary_min": 72000.12,
+      "salary_max": 72000.12,
+      "salary_is_predicted": "1",
+      "contract_time": "part_time"
+    }
+  ]
+}

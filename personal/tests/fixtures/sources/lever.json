@@ -1,0 +1,74 @@
+[
+  {
+    "id": "7f1c9a2e-0b5d-4c3e-9a77-1d2e3f4a5b6c",
+    "text": "Desenvolvedor Frontend Pleno",
+    "categories": {
+      "location": "Belo Horizonte",
+      "commitment": "CLT - Tempo integral",
+      "team": "Produto",
+      "allLocations": [
+        "Belo Horizonte",
+        "Remoto - Brasil"
+      ]
+    },
+    "country": "BR",
+    "workplaceType": "hybrid",
+    "salaryRange": {
+      "min": 9000,
+      "max": 12500,
+      "currency": "BRL",
+      "interval": "per-month-salary"
+    },
+    "descriptionPlain": "A Pão de Queijo Labs busca uma pessoa para trabalhar com React e TypeScript.",
+    "description": "<div>A Pão de Queijo Labs busca uma pessoa para trabalhar com React e TypeScript.</div>",
+    "lists": [
+      {
+        "text": "Requisitos",
+        "content": "<li>Experiência com React</li><li>Conhecimento em testes automatizados</li>"
+      },
+      {
+        "text": "Benefícios",
+        "content": "<li>Vale-refeição</li><li>Plano de saúde</li>"
+      }
+    ],
+    "additionalPlain": "Valorizamos a diversidade e incentivamos candidaturas de todas as pessoas.",
+    "hostedUrl": "https://jobs.lever.co/paodequeijolabs/7f1c9a2e-0b5d-4c3e-9a77-1d2e3f4a5b6c",
+    "applyUrl": "https://jobs.lever.co/paodequeijolabs/7f1c9a2e-0b5d-4c3e-9a77-1d2e3f4a5b6c/apply",
+    "createdAt": 1762430400000
+  },
+  {
+    "id": "b2c3d4e5-0000-4000-8000-000000000002",
+    "text": "Contract Data Analyst",
+    "categories": {
+      "location": "Lisbon, Portugal",
+      "commitment": "Contractor"
+    },
+    "workplaceType": "unspecified",
+    "descriptionPlain": "Short-term analysis project, fully remote within Portugal.",
+    "lists": [],
+    "hostedUrl": "https://jobs.lever.co/paodequeijolabs/b2c3d4e5-0000-4000-8000-000000000002",
+    "applyUrl": "https://jobs.lever.co/paodequeijolabs/b2c3d4e5-0000-4000-8000-000000000002/apply",
+    "createdAt": 1762516800000
+  },
+  {
+    "id": "broken-item",
+    "text": [
+      "Item",
+      "quebrado"
+    ],
+    "categories": {
+      "location": "Recife"
+    },
+    "salaryRange": {
+      "min": 1000,
+      "max": 2000,
+      "currency": "BRL",
+      "interval": "per-month-salary"
+    },
+    "lists": {
+      "text": "isto deveria ser uma lista"
+    },
+    "hostedUrl": "https://jobs.lever.co/paodequeijolabs/broken-item",
+    "createdAt": "not-a-date"
+  }
+]
